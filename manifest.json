@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "WhatsApp Contact Downloader",
+  "version": "1.0",
+  "description": "Download WhatsApp group contacts and send them to API",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://yourapi.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/download.png",
+      "48": "icons/download.png",
+      "128": "icons/download.png"
+    }
+  },
+  "icons": {
+    "16": "icons/download.png",
+    "48": "icons/download.png",
+    "128": "icons/download.png"
+  }
+}
